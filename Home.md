@@ -24,7 +24,7 @@ Make sure com port(s) are disabled on second PC and mouse is being used only on 
 
 ![image](https://github.com/RaloOnhead/abcdefghijk/assets/31114804/e809d448-54f4-42fb-a838-934beb0f5315)
 
-If using VPN make sure you allow local network sharing or moonlight won't detect the samme network as your main and/or second PC. 
+If using VPN make sure you allow local network sharing or moonlight won't detect the same network as your main and/or second PC. 
 
 Set your network profile to private on both PCs
 
